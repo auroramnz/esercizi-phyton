@@ -1,0 +1,152 @@
+# ========================================================================
+# 1. TRE TASK IN FORMA TESTUALE (Algoritmi espressi tramite stringhe/print)
+# ========================================================================
+print("=== ESERCIZIO: TRE TASK (ALGORITMI) ===")
+
+task1 = """
+Task 1: Acquistare uno snack da un distributore automatico
+1. Avvicinarsi al distributore automatico.
+2. Scegliere lo snack desiderato ed esaminare il codice associato (es. 'E4').
+3. Verificare il prezzo del prodotto sul display.
+4. Inserire il denaro (monete, banconote) o avvicinare la carta al lettore POS.
+5. Digitare il codice dello snack sulla tastiera numerica.
+6. Attendere che il meccanismo eroghi lo snack nel vano di ritiro.
+7. Ritirare lo snack e l'eventuale resto.
+"""
+
+task2 = """
+Task 2: Fare la spesa al supermercato
+1. Prendere un carrello o un cestino all'ingresso.
+2. Leggere il primo elemento presente sulla lista della spesa.
+3. Raggiungere la corsia corretta e prelevare il prodotto dallo scaffale.
+4. Ripetere i passi per tutti gli elementi della lista.
+5. Dirigersi alle casse e posizionare i prodotti sul nastro trasportatore.
+6. Attendere la scansione dei codici a barre da parte del cassiere.
+7. Effettuare il pagamento (contanti o carta).
+8. Imbustare la spesa e allontanarsi.
+"""
+
+task3 = """
+Task 3: Riempire il serbatoio dell'auto al self-service
+1. Posizionare l'auto davanti alla pompa di carburante corretta e spegnere il motore.
+2. Aprire lo sportellino del serbatoio.
+3. Inserire i contanti o la carta di pagamento nella colonnina automatica.
+4. Selezionare il numero della pompa di rifornimento utilizzata.
+5. Inserire l'erogatore nel bocchettone del serbatoio dell'auto.
+6. Premere la leva della pistola per avviare il flusso di carburante.
+7. Attendere lo scatto di arresto automatico della pompa.
+8. Riporre l'erogatore nella sua sede e chiudere il tappo del serbatoio.
+"""
+
+print(task1)
+print(task2)
+print(task3)
+
+
+# ========================================================================
+# 2. ESERCIZIO: Memorizzare 25 studenti in una variabile
+# ========================================================================
+# Assegnazione del valore tramite operatore =
+numero_studenti = 25
+
+
+# ========================================================================
+# 3. ESERCIZIO: Memorizzare 25 studenti e stamparli a video
+# ========================================================================
+print("\n=== ESERCIZIO: VARIABILE STUDENTI ===")
+studenti_classe = 25
+print("Numero studenti memorizzato:", studenti_classe)
+
+
+# ========================================================================
+# 4. ESERCIZIO: Creare una variabile con "Epicode" e stamparla
+# ========================================================================
+print("\n=== ESERCIZIO: STRINGA EPCODE ===")
+scuola = "Epicode"
+print("Nome della scuola:", scuola)
+
+
+# ========================================================================
+# 5. ESERCIZIO: Operazioni sequenziali sulla variabile x = 10
+# ========================================================================
+print("\n=== ESERCIZIO: OPERAZIONI SU X ===")
+x = 10
+print("Valore iniziale di x:", x)
+
+# Incremento di 2
+x = x + 2
+print("Valore di x incrementato di 2 (x + 2):", x)
+
+# Moltiplicazione per 3
+x = x * 3
+print("Valore di x moltiplicato per 3 (x * 3):", x)
+
+
+# ========================================================================
+# 6. ESERCIZIO: Calcolare e stampare la lunghezza delle stringhe con len()
+# ========================================================================
+print("\n=== ESERCIZIO: LUNGHEZZA STRINGHE ===")
+str1 = "Windows"
+str2 = "Excel"
+str3 = "Powerpoint"
+str4 = "Word"
+
+print("Lunghezza di '" + str1 + "':", len(str1))
+print("Lunghezza di '" + str2 + "':", len(str2))
+print("Lunghezza di '" + str3 + "':", len(str3))
+print("Lunghezza di '" + str4 + "':", len(str4))
+
+
+# ========================================================================
+# 7. ESERCIZIO: Calcolare i secondi in un anno non bisestile
+# ========================================================================
+print("\n=== ESERCIZIO: CALCOLO SECONDI IN UN ANNO ===")
+giorni = 365
+ore_giorno = 24
+minuti_ora = 60
+secondi_minuto = 60
+
+secondi_totali = giorni * ore_giorno * minuti_ora * secondi_minuto
+print("Secondi totali in un anno non bisestile:", secondi_totali)
+
+
+# ========================================================================
+# 8. ESERCIZIO: Manipolazione della stringa my_string
+# ========================================================================
+print("\n=== ESERCIZIO: MANIPOLAZIONE DI MY_STRING ===")
+my_string = "I am studying Python"
+
+# Uppercase
+print("Caratteri maiuscoli:", my_string.upper())
+
+# Lowercase
+print("Caratteri minuscoli:", my_string.lower())
+
+# Sostituzione
+stringa_modificata = my_string.replace("Python", "a lot")
+print("Stringa modificata (.replace):", stringa_modificata)
+
+# Metodo .strip()
+stringa_stripped = my_string.strip()
+print("Stringa dopo .strip():", stringa_stripped)
+print("Spiegazione .strip(): Non cambia nulla visivamente poiché la stringa originale")
+print("non presenta spazi bianchi vuoti all'inizio (prima di 'I') o alla fine (dopo 'n').")
+
+# Metodo .split()
+token = my_string.split()
+print("Token trovati (.split()):", token)
+
+
+# ========================================================================
+# 9. ESERCIZIO: Ispezione liste studenti e corsi
+# ========================================================================
+print("\n=== ESERCIZIO: LISTE STUDENTI E CORSI ===")
+studenti = ["Alex", "Bob", "Cindy", "Dan", "Emma", "Faith", "Grace", "Henry"]
+corsi = ["Cybersecurity", "Data Analyst", "Backend", "Frontend", "Data Analyst", "Backend"]
+
+print("Lista studenti:", studenti)
+print("Numero totale di studenti (len):", len(studenti))
+
+print("Lista corsi:", corsi)
+print("Numero totale di corsi inseriti (len):", len(corsi))
+print("Nota: Le due liste hanno lunghezze differenti (8 studenti contro 6 corsi).")
